@@ -6,6 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
             Console.WriteLine("This is a feature branch.");
+            Console.WriteLine("Коммит для защиты");
         }
     }
 }
